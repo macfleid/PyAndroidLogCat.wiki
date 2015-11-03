@@ -1,0 +1,17 @@
+Python Android Logcat parser.
+
+Something really annoying when you do an application and give it for test is knowing what happened for your app. Install this script for testers.
+You can : 
+1. watch live logging actions on your application
+2. save a file on your computer containing all the logs 
+3. watch live all log > warning
+4. save a file containing all log > warning
+
+# Setup
+- install android sdk
+- change this line in scrypt : 
+self.sdkPath = 'C:/Program Files (x86)/Eclipse_android/sdk/platform-tools/adb.exe'
+with your installed sdk path
+
+in script set the package you wanna see by changing variable : "myPackage"
+if you got some packages inside that you don't want see logging, just add them in variable "packageToRemove"
